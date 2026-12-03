@@ -34,7 +34,8 @@ The [`nvim/`](nvim/) directory maps to `~/.config/nvim/`. [`init.lua`](nvim/init
 - [`lua/plugins/wakatime.lua`](nvim/lua/plugins/wakatime.lua) loads WakaTime at startup.
 - [`.neoconf.json`](nvim/.neoconf.json) enables Neodev library and plugin support plus `lua_ls` in Neoconf.
 - [`stylua.toml`](nvim/stylua.toml) formats Lua with two-space indentation and a 120-column width.
-- [`lua/config/keymaps.lua`](nvim/lua/config/keymaps.lua) and [`lua/config/autocmds.lua`](nvim/lua/config/autocmds.lua) contain no local overrides. [`lua/plugins/example.lua`](nvim/lua/plugins/example.lua) is a disabled sample.
+- [`lua/config/keymaps.lua`](nvim/lua/config/keymaps.lua) makes `Ctrl-/` open the floating terminal in the directory highlighted in the Snacks explorer. When the explorer is closed, it uses the project root. `Ctrl-_` is mapped the same way for terminals that send that keycode.
+- [`lua/config/autocmds.lua`](nvim/lua/config/autocmds.lua) contains no local overrides. [`lua/plugins/example.lua`](nvim/lua/plugins/example.lua) is a disabled sample.
 
 ## Legacy Vim and Neovim files
 
