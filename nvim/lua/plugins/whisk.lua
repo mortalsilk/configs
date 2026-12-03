@@ -5,6 +5,9 @@ return {
     init = function()
       vim.g.whisk_auto_setup = 0
     end,
-    opts = {},
+    opts = {
+      cursor = { enabled = false },
+      keymaps = { cursor = false },
+    },
   },
 }

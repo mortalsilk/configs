@@ -32,7 +32,8 @@ The [`nvim/`](nvim/) directory maps to `~/.config/nvim/`. [`init.lua`](nvim/init
 - [`lua/plugins/dashboard.lua`](nvim/lua/plugins/dashboard.lua) replaces the startup banner with the compact `MAHDI/ACC` art.
 - [`lua/plugins/emmet.lua`](nvim/lua/plugins/emmet.lua) enables the Emmet language server for HTML, CSS, SCSS, Less, JSX, TSX, Vue, Svelte, and Astro.
 - [`lua/plugins/wakatime.lua`](nvim/lua/plugins/wakatime.lua) loads WakaTime at startup.
-- [`lua/plugins/whisk.lua`](nvim/lua/plugins/whisk.lua) loads Whisk after startup to animate cursor motions and scrolling. It disables Whisk's automatic setup so lazy.nvim configures it once with the plugin defaults.
+- [`lua/plugins/smear_cursor.lua`](nvim/lua/plugins/smear_cursor.lua) enables Smear Cursor's terminal cursor trail with its default options.
+- [`lua/plugins/whisk.lua`](nvim/lua/plugins/whisk.lua) loads Whisk after startup for smooth scrolling. Its cursor animation and cursor-motion keymaps are disabled so Smear Cursor handles cursor effects. Whisk's automatic setup is disabled so lazy.nvim configures it once.
 - [`.neoconf.json`](nvim/.neoconf.json) enables Neodev library and plugin support plus `lua_ls` in Neoconf.
 - [`stylua.toml`](nvim/stylua.toml) formats Lua with two-space indentation and a 120-column width.
 - [`lua/config/keymaps.lua`](nvim/lua/config/keymaps.lua) makes `Ctrl-/` open the terminal in the directory highlighted in the Snacks explorer. When the explorer is closed, it uses the project root. `Ctrl-_` is mapped the same way for terminals that send that keycode.
